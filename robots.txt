@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Yayına aldıktan sonra sitemap adresini kendi GitHub Pages / alan adınıza göre güncelleyin.
+Sitemap: https://KULLANICI.github.io/REPO-ADI/sitemap.xml
